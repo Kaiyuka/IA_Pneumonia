@@ -1,0 +1,16 @@
+Acurácia final: 0.8189
+
+MATRIZ DE CONFUSÃO
+[[194  40]
+ [ 73 317]]
+
+RELATÓRIO DE CLASSIFICAÇÃO
+
+              precision    recall  f1-score   support
+
+NORMAL           0.73      0.83      0.77       234
+PNEUMONIA        0.89      0.81      0.85       390
+
+accuracy                             0.82       624
+macro avg        0.81      0.82      0.81       624
+weighted avg     0.83      0.82      0.82       624
